@@ -1,1 +1,1 @@
-# Sales-Customer-Insights-Dashboard
+# Sales & Customer Insights Dashboard
